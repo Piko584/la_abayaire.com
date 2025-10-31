@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>La Abayaire — Elegant Abayas</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap head-grid">
+      <a class="brand" href="#">
+        <span class="brand-mark">LA</span>
+        <span class="brand-text">La Abayaire</span>
+      </a>
+
+      <nav class="nav">
+        <a href="#shop">Shop</a>
+        <a href="#size-chart">Size Chart</a>
+        <a href="#payment">Payment</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <button class="cart-btn" id="openCartBtn">
+        <span class="cart-count" id="cartCount">0</span> 🛒
+      </button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <h1>Assalamu Alaikum! Welcome to La Abayaire</h1>
+      <p>— where elegance meets modesty.</p>
+      <a class="btn" href="#shop">Browse Designs</a>
+    </div>
+  </section>
+
+  <!-- Shop Section -->
+  <main id="shop" class="wrap">
+    <h2 class="section-title">Our Designs</h2>
+    <div class="grid products" id="productsGrid">
+
+      <!-- Product 1 -->
+      <article class="product-card">
+        <img src="abaya1.jpg" alt="Classic Black Abaya" class="product-media" />
+        <div class="product-body">
+          <h3>New Collection</h3>
+          <p class="price">৳ 1750</p>
+          <label class="select">
+            <span>Size</span>
+            <select>
+              <option>S</option><option>M</option><option>L</option><option>XL</option>
+            </select>
+          </label>
+          <button class="btn add-btn" data-id="1">Add to Cart</button>
+        </div>
+      </article>
+
+      <!-- Product 2 -->
+      <article class="product-card">
+        <img src="abaya2.jpg" alt="Pearl Flow Abaya" class="product-media" />
+        <div class="product-body">
+          <h3>Premium Purple Abaya</h3>
+          <p class="price">৳ 1400</p>
+          <label class="select">
+            <span>Size</span>
+            <select>
+              <option>S</option><option>M</option><option>L</option><option>XL</option>
+            </select>
+          </label>
+          <button class="btn add-btn" data-id="2">Add to Cart</button>
+        </div>
+      </article>
+
+      <!-- Product 3 -->
+      <article class="product-card">
+        <img src="abaya3.jpg" alt="Desert Rose Abaya" class="product-media" />
+        <div class="product-body">
+          <h3>Premium Red and Black</h3>
+          <p class="price">৳ 1900</p>
+          <label class="select">
+            <span>Size</span>
+            <select>
+              <option>S</option><option>M</option><option>L</option><option>XL</option>
+            </select>
+          </label>
+          <button class="btn add-btn" data-id="3">Add to Cart</button>
+        </div>
+      </article>
+
+      <!-- Product 4 -->
+      <article class="product-card">
+        <img src="abaya4.jpg" alt="Olive Haze Abaya" class="product-media" />
+        <div class="product-body">
+          <h3>Sea Green Abaya</h3>
+          <p class="price">৳ 1300</p>
+          <label class="select">
+            <span>Size</span>
+            <select>
+              <option>S</option><option>M</option><option>L</option><option>XL</option>
+            </select>
+          </label>
+          <button class="btn add-btn" data-id="4">Add to Cart</button>
+        </div>
+      </article>
+
+      <!-- Product 5 -->
+      <article class="product-card">
+        <img src="abaya5.jpg" alt="Midnight Navy Abaya" class="product-media" />
+        <div class="product-body">
+          <h3>Zate Black Abaya</h3>
+          <p class="price">৳ 2200</p>
+          <label class="select">
+            <span>Size</span>
+            <select>
+              <option>S</option><option>M</option><option>L</option><option>XL</option>
+            </select>
+          </label>
+          <button class="btn add-btn" data-id="5">Add to Cart</button>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <!-- Size Chart -->
+  <section id="size-chart" class="wrap section">
+    <h2 class="section-title">Size Chart</h2>
+    <div class="table-scroll">
+      <table class="size-table">
+        <thead>
+          <tr>
+            <th>Size</th>
+            <th>Shoulder</th>
+            <th>Sleeve</th>
+            <th>Bust</th>
+            <th>Length</th>
+          </tr>
+        </thead>
+        <tbody id="sizeRows"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- Payment -->
+  <section id="payment" class="wrap section">
+    <h2 class="section-title">Payment Methods</h2>
+    <div class="pay-grid">
+      <div class="pay-card">
+        <h3>bKash</h3>
+        <p class="wallet-number">01641667676</p>
+        <ol>
+          <li>Open bKash → Send Money</li>
+          <li>Number: <strong>01641667676</strong></li>
+          <li>Enter amount & name in reference</li>
+        </ol>
+      </div>
+      <div class="pay-card">
+        <h3>Nagad</h3>
+        <p class="wallet-number">01641667676</p>
+        <ol>
+          <li>Open Nagad → Send Money</li>
+          <li>Number: <strong>01641667676</strong></li>
+          <li>Enter amount & name in reference</li>
+        </ol>
+      </div>
+      <div class="pay-card">
+        <h3>Rocket</h3>
+        <p class="wallet-number">01641667676</p>
+        <ol>
+          <li>Open Rocket → Send Money</li>
+          <li>Number: <strong>01641667676</strong></li>
+          <li>Enter amount & name in reference</li>
+        </ol>
+      </div>
+    </div>
+    <div class="note">
+      After payment, send screenshot and details via:
+      <a class="link" href="https://www.facebook.com/share/17U2kmLDqd/?mibextid=wwXIfr" target="_blank">Facebook Page</a>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="wrap section">
+    <h2 class="section-title">Contact</h2>
+    <p><strong>La Abayaire</strong></p>
+    <p>Payments (bKash / Nagad / Rocket): <strong>01641667676</strong></p>
+  </section>
+
+  <footer class="site-footer">
+    <div class="wrap foot-grid">
+      <p>© <span id="year"></span> La Abayaire. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Cart Drawer -->
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+    <div class="cart-head">
+      <h3>Your Cart</h3>
+      <button class="icon-btn" id="closeCartBtn">✕</button>
+    </div>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="cart-foot">
+      <div class="cart-total"><span>Total:</span> <strong id="cartTotal">৳0</strong></div>
+      <button class="btn" id="checkoutBtn">Checkout</button>
+    </div>
+  </aside>
+
+  <div id="toast" class="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
+
